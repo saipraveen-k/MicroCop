@@ -1,4 +1,22 @@
 
+# MicroCop
+
+MicroCop is a personal copy of [MetaGPT](https://github.com/geekan/MetaGPT) 1.0, the multi-agent framework by DeepWisdom, kept as a base for experiments with agents that work together. The framework is the work of the MetaGPT authors and is used under its MIT licence.
+
+What differs from the original so far: fixed dependency versions that can still be installed, and a test workflow that runs without AI keys.
+
+```bash
+git clone https://github.com/saipraveen-k/MicroCop
+cd MicroCop
+pip install -e .          # Python 3.9 to 3.11
+metagpt --init-config     # then add your AI key to ~/.metagpt/config2.yaml
+metagpt "Create a 2048 game"
+```
+
+The rest of this page is MetaGPT's own README.
+
+---
+
 # MetaGPT: The Multi-Agent Framework
 
 <p align="center">
