@@ -2,30 +2,19 @@ name: Pre-commit checks
 
 on:
   pull_request:
-    branches:
-      - '**'
-  push: 
-    branches: 
-      - '**'
-          
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
 jobs:
   pre-commit-check:
     runs-on: ubuntu-latest
-    environment: pre-commit
     steps:
-    - name: Checkout Source Code
-      uses: actions/checkout@v2
-
-    - name: Setup Python
-      uses: actions/setup-python@v2
-      with:
-        python-version: '3.9.17'
-        
-    - name: Install pre-commit
-      run: pip install pre-commit
-      
-    - name: Initialize pre-commit
-      run: pre-commit install
-      
-    - name: Run pre-commit hooks
-      run: pre-commit run --all-files
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install pre-commit
+      - run: pre-commit run --all-files --show-diff-on-failure
