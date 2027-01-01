@@ -8,7 +8,7 @@ What differs from the original so far: fixed dependency versions that can still 
 ```bash
 git clone https://github.com/saipraveen-k/MicroCop
 cd MicroCop
-pip install -e .          # Python 3.9 to 3.11
+pip install -e .          # Python 3.10 to 3.11
 metagpt --init-config     # then add your AI key to ~/.metagpt/config2.yaml
 metagpt "Create a 2048 game"
 ```
@@ -69,8 +69,8 @@ The rest of this page is MetaGPT's own README.
 
 ### Installation
 
-> Ensure that Python 3.9 or later, but less than 3.12, is installed on your system. You can check this by using: `python --version`.  
-> You can use conda like this: `conda create -n metagpt python=3.9 && conda activate metagpt`
+> Ensure that Python 3.10 or later, but less than 3.12, is installed on your system. You can check this by using: `python --version`.  
+> You can use conda like this: `conda create -n metagpt python=3.11 && conda activate metagpt`
 
 ```bash
 pip install --upgrade metagpt

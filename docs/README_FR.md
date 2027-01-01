@@ -59,8 +59,8 @@
 
 ### Installation
 
-> Assurez-vous que Python 3.9 ou supérieur, mais inférieur à 3.12, est installé sur votre système. Vous pouvez le vérifier en utilisant : `python --version`.  
-> Vous pouvez utiliser conda comme suit : `conda create -n metagpt python=3.9 && conda activate metagpt`
+> Assurez-vous que Python 3.10 ou supérieur, mais inférieur à 3.12, est installé sur votre système. Vous pouvez le vérifier en utilisant : `python --version`.  
+> Vous pouvez utiliser conda comme suit : `conda create -n metagpt python=3.11 && conda activate metagpt`
 
 ```bash
 pip install --upgrade metagpt

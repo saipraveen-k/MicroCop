@@ -29,7 +29,7 @@ extras_require = {
     "search-ddg": ["duckduckgo-search~=4.1.1"],
     # "ocr": ["paddlepaddle==2.4.2", "paddleocr~=2.7.3", "tabulate==0.9.0"],
     "rag": [
-        "llama-index-core==0.10.15",
+        "llama-index-core==0.10.24",
         "llama-index-embeddings-azure-openai==0.1.6",
         "llama-index-embeddings-openai==0.1.5",
         "llama-index-embeddings-gemini==0.1.6",
@@ -72,7 +72,7 @@ extras_require["pyppeteer"] = [
 extras_require["dev"] = (["pylint~=3.0.3", "black~=23.3.0", "isort~=5.12.0", "pre-commit~=3.6.0"],)
 extras_require["android_assistant"] = [
     "pyshine==0.0.9",
-    "opencv-python==4.6.0.66",
+    "opencv-python==4.8.1.78",
     "protobuf<3.20,>=3.9.2",
     "modelscope",
     "tensorflow==2.9.1; os_name == 'linux'",
@@ -107,7 +107,7 @@ setup(
     license="MIT",
     keywords="metagpt multi-agent multi-role programming gpt llm metaprogramming",
     packages=find_packages(exclude=["contrib", "docs", "examples", "tests*"]),
-    python_requires=">=3.9, <3.12",
+    python_requires=">=3.10, <3.12",
     install_requires=requirements,
     extras_require=extras_require,
     cmdclass={
