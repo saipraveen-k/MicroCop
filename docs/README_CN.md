@@ -29,8 +29,8 @@
 ## 安装
 ### Pip安装
 
-> 确保您的系统已安装 Python 3.9 或更高版本。您可以使用以下命令来检查：`python --version`。  
-> 您可以这样使用 conda：`conda create -n metagpt python=3.9 && conda activate metagpt`
+> 确保您的系统已安装 Python 3.10 或更高版本。您可以使用以下命令来检查：`python --version`。  
+> 您可以这样使用 conda：`conda create -n metagpt python=3.11 && conda activate metagpt`
 
 ```bash
 pip install metagpt

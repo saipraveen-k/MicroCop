@@ -61,7 +61,7 @@ MetaGPT Community - The position of Chief Evangelist rotates on a monthly basis.
 10.  How to change the investment amount?
     1.  You can view all commands by typing `metagpt --help`
 11.  Which version of Python is more stable?
-    1.  python3.9 / python3.10
+    1.  python3.10 / python3.11
 12.  Can't use GPT-4, getting the error "The model gpt-4 does not exist."
     1.  OpenAI's official requirement: You can use GPT-4 only after spending $1 on OpenAI.
     1.  Tip: Run some data with gpt-3.5-turbo (consume the free quota and $1), and then you should be able to use gpt-4.

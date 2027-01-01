@@ -4,4 +4,3 @@
 # @Author  : alexanderwu
 # @File    : __init__.py
 
-from metagpt import _compat as _  # noqa: F401

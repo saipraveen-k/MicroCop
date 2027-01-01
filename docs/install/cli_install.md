@@ -3,15 +3,15 @@
 ### Support System and version
 | System Version | Python Version  |  Supported  |
 |      ----      |     ----        |   -----   |
-|   macOS 13.x   |    python 3.9   |    Yes    |
-|   Windows 11   |    python 3.9   |    Yes    |
-|   Ubuntu 22.04 |    python 3.9   |    Yes    |
+|   macOS 13.x   |    python 3.10  |    Yes    |
+|   Windows 11   |    python 3.10  |    Yes    |
+|   Ubuntu 22.04 |    python 3.10  |    Yes    |
 
 ### Detail Installation
 ```bash
-# Step 1: Ensure that Python 3.9+ is installed on your system. You can check this by using:
+# Step 1: Ensure that Python 3.10+ is installed on your system. You can check this by using:
 # You can use conda to initialize a new python env
-#     conda create -n metagpt python=3.9
+#     conda create -n metagpt python=3.11
 #     conda activate metagpt
 python3 --version
 

@@ -3,16 +3,16 @@
 ### 支持的系统和版本
 |     系统版本     | Python 版本     |  是否支持  |
 |      ----      |     ----        |   -----   |
-|   macOS 13.x   |    python 3.9   |    是    |
-|   Windows 11   |    python 3.9   |    是    |
-|   Ubuntu 22.04 |    python 3.9   |    是    |
+|   macOS 13.x   |    python 3.10  |    是    |
+|   Windows 11   |    python 3.10  |    是    |
+|   Ubuntu 22.04 |    python 3.10  |    是    |
 
 ### 详细安装
 
 ```bash
-# 步骤 1: 确保您的系统安装了 Python 3.9 或更高版本。您可以使用以下命令来检查:
+# 步骤 1: 确保您的系统安装了 Python 3.10 或更高版本。您可以使用以下命令来检查:
 # 您可以使用 conda 来初始化一个新的 Python 环境
-#     conda create -n metagpt python=3.9
+#     conda create -n metagpt python=3.11
 #     conda activate metagpt
 python3 --version
 

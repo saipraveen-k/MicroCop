@@ -1,5 +1,5 @@
-# Use a base image with Python3.9 and Nodejs20 slim version
-FROM nikolaik/python-nodejs:python3.9-nodejs20-slim
+# Use a base image with Python3.11 and Nodejs20 slim version
+FROM nikolaik/python-nodejs:python3.11-nodejs20-slim
 
 # Install Debian software needed by MetaGPT and clean up in one RUN command to reduce image size
 RUN apt update &&\
